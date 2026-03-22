@@ -1,0 +1,17 @@
+{
+  "bank": "Inecobank",
+  "topics": {
+    "credits": {
+      "url": "https://www.inecobank.am/am/personal/loans",
+      "content": "Just a moment...\nEnable JavaScript and cookies to continue"
+    },
+    "deposits": {
+      "url": "https://www.inecobank.am/am/personal/deposits",
+      "content": "Just a moment...\nEnable JavaScript and cookies to continue"
+    },
+    "branches": {
+      "url": "https://www.inecobank.am/am/branches",
+      "content": "Just a moment...\nEnable JavaScript and cookies to continue"
+    }
+  }
+}
